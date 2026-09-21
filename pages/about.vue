@@ -19,6 +19,8 @@ const pageToc = useState("pageToc", () => null);
 
 pageToc.value = {
   links: [
+    { id: "summary", text: "Summary" },
+    { id: "skills", text: "Skills" },
     { id: "work-experience", text: "Work Experience", children: [
       { id: "exp-wibicon", text: "PT Wibicon Karya Indonesia" },
       { id: "exp-dibimbing", text: "dibimbing.id" },
@@ -98,6 +100,36 @@ onBeforeUnmount(() => {
               Download CV
             </NuxtLink>
           </div>
+        </div>
+      </div>
+
+      <!-- summary -->
+      <h2 id="summary" class="text-2xl font-bold my-4">Summary</h2>
+      <p class="text-lg mb-4">
+        Odoo Developer dengan pengalaman membangun dan mengupgrade modul Odoo 14 dan Odoo 18 untuk perusahaan
+        manufaktur. Berpengalaman melakukan migrasi data dari Odoo 10 ke Odoo 18. Terbiasa mengembangkan modul kustom, integrasi API (Flutter, XML-RPC), dashboard operasional, dan mempublikasikan modul open-source di Odoo Apps Store. 
+        Juga berpengalaman disisi infrastruktur (Linux, Docker, Monitoring) dan pengembangan Web Development (Javascript, Vue). 
+      </p>
+
+      <!-- skills -->
+      <h2 id="skills" class="text-2xl font-bold my-4">Skills</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+        <div>
+          <h3 class="text-lg font-semibold mb-1">Odoo</h3>
+          <p>Odoo 14, Odoo 18 &middot; ERP customization, data migration, module development, publikasi di Odoo
+            Apps Store</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-1">Cloud &amp; Infrastructure</h3>
+          <p>Linux, Docker, Traefik, Grafana, Prometheus</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-1">JavaScript &amp; Web</h3>
+          <p>Vue.js, Nuxt 3, Tailwind CSS</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-1">Lainnya</h3>
+          <p>Python, XML-RPC, Flutter, PostgreSQL, PyQt6, Git</p>
         </div>
       </div>
 
