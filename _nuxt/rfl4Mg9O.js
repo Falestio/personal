@@ -1,0 +1,1 @@
+import{_ as e}from"./CFTFLcWQ.js";import{z as t,A as a,c}from"./JwJnDAHE.js";import"./CZoubY4t.js";import"./DlAUqK2U.js";const l={__name:"cv",setup(n){return t({title:"Falestio | CV",description:"CV of Falestio Hanif Al Hakim - Odoo Developer"}),(r,_)=>{const o=e;return c(),a(o)}}};export{l as default};
