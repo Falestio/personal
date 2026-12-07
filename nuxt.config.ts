@@ -24,6 +24,9 @@ export default defineNuxtConfig({
     name: "Falestio personal website",
   },
 
+  // OG image generator isn't used (pages set a plain ogImage meta) and it breaks the dev server (unenv path error)
+  ogImage: { enabled: false },
+
   routeRules: {
     "/": { redirect: "/about" },
   },

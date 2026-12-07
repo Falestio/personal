@@ -1,6 +1,8 @@
 import type { Config } from "tailwindcss";
 
 export default <Partial<Config>>{
+  // pages/ is not picked up automatically, so classes used only there were never generated
+  content: ["./pages/**/*.vue"],
   theme: {
     extend: {
       fontFamily: {

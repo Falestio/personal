@@ -99,6 +99,14 @@ onBeforeUnmount(() => {
               <PhosphorIconDownloadSimple class="text-lg" />
               Download CV
             </NuxtLink>
+            <NuxtLink
+              to="/cv-ats"
+              target="_blank"
+              class="flex items-center gap-1 hover:text-fruit-salad-300 focus:outline-none"
+            >
+              <PhosphorIconDownloadSimple class="text-lg" />
+              CV ATS
+            </NuxtLink>
           </div>
         </div>
       </div>
@@ -106,9 +114,9 @@ onBeforeUnmount(() => {
       <!-- summary -->
       <h2 id="summary" class="text-2xl font-bold my-4">Summary</h2>
       <p class="text-lg mb-4">
-        Odoo Developer dengan pengalaman membangun dan mengupgrade modul Odoo 14 dan Odoo 18 untuk perusahaan
+        Odoo Developer dengan pengalaman membangun dan meng-upgrade modul Odoo 14 dan Odoo 18 untuk perusahaan
         manufaktur. Berpengalaman melakukan migrasi data dari Odoo 10 ke Odoo 18. Terbiasa mengembangkan modul kustom, integrasi API (Flutter, XML-RPC), dashboard operasional, dan mempublikasikan modul open-source di Odoo Apps Store. 
-        Juga berpengalaman disisi infrastruktur (Linux, Docker, Monitoring) dan pengembangan Web Development (Javascript, Vue). 
+        Juga berpengalaman di sisi infrastruktur (Linux, Docker, Monitoring) dan pengembangan Web Development (JavaScript, Vue). 
       </p>
 
       <!-- skills -->

@@ -1,6 +1,18 @@
-- [] satukan projects yang dikerjakan di tempat kerja, merge work experience dan projects
-- [] jika bukan termasuk pengalaman kerja masukan ke other project
-- [] mention data migration di sierra
-- [] short summary
-- [] skills: odoo versions, clouds skills, javascripts web skills,
-- [] add implementator sertifications
+Mohon dapat disesuaikan CV-nya dengan urutan berikut:
+Introduction → Education → Work Experience → Organizational Experience → Project Experience → Training/Courses/Certifications → Awards (if any) → Skills → Tools
+·  Gunakan Bahasa Inggris untuk seluruh isi CV.
+·  Gunakan bold pada semua judul/heading.
+·  Gunakan font standar dengan ukuran yang konsisten di seluruh dokumen. Rekomendasi font: Arial, Times New Roman, Calibri, Helvetica, Georgia, atau Verdana.
+
+Berikut beberapa hal yang mungkin bisa menjadi masukkan:
+Header & Informasi Kontak:  Format: Nomor HP | Email | LinkedIn | Domisili. (contoh: Alam Sutera, Tangerang).
+Lengkapi Deskripsi Magang di dibimbing.id: Posisi Fullstack Engineer Intern (Feb–Jun 2024) saat ini belum memiliki rincian tugas maupun hasil kerja. Menambahkan 2–3 poin singkat tentang fitur atau aplikasi yang dikembangkan saat magang akan membuat rekam jejaknya terlihat lebih lengkap.
+Tambahkan Angka Dampak (Metrics) & Tautan Portofolio: Deskripsi modul pada proyek Sierra dan Bapelkes Krakatau Steel sudah sangat kaya secara teknis; akan makin menonjol jika ditambah sedikit skala hasil kerja (misalnya jumlah pengguna aktif sistem, efisiensi waktu proses, atau total unduhan modul di Odoo Apps Store). Cantumkan juga tautan (link) menuju GitHub dan Odoo Apps Store agar rekruter bisa langsung mengecek karyanya.
+Perjelas Perbedaan Peran & Rapikan Bullet Point: Pada PT Wibicon Karya Indonesia, beri pembeda singkat antara tanggung jawab saat periode Kontrak (2025–2026) dan Remote (2026–Sekarang), lalu tambahkan tanda titik bullet (•) di setiap sub-poin proyek agar lebih mudah dibaca.
+Perbaiki Ejaan Kecil & Siapkan Versi 1 Kolom untuk ATS:
+
+Di paragraf pembuka, perbaiki penulisan "mengupgrade" menjadi "meng-upgrade", "disisi" menjadi "di sisi", dan "Javascript" menjadi "JavaScript".
+
+Cantumkan IPK D3 Telkom University untuk memperkuat bagian Education.
+
+Format 2 kolom ini sudah rapi untuk dikirim langsung ke user/HR, namun sebaiknya siapkan juga salinan 1 kolom polos khusus untuk melamar lewat job portal berbasis ATS.
