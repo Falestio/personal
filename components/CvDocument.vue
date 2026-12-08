@@ -37,7 +37,7 @@ function printCv() {
           | Martapura, South Sumatra
         </p>
         <p>
-          Portfolio: <a href="https://falestio.my.id/">falestio.my.id</a>
+          Portfolio: <a href="https://falestio-personal.nuxt.space/about//">https://falestio-personal.nuxt.space/about/</a>
           | Odoo Apps Store: <a href="https://apps.odoo.com/apps/browse?repo_maintainer_id=904289">apps.odoo.com/apps/browse?repo_maintainer_id=904289</a>
         </p>
       </header>
