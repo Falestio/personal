@@ -73,7 +73,7 @@ function printCv() {
         <h2>Work Experience</h2>
         <div class="cv-body">
           <div class="cv-entry">
-            <p><strong>PT Wibicon Karya Indonesia</strong></p>
+            <p><strong class="cv-job">PT Wibicon Karya Indonesia</strong></p>
 
             <p><strong>Odoo Developer</strong> - 2 Years | Jan 2025 - Jan 2026 (Contract) | Feb 2026 - Present (Contract, Remote)</p>          </div>
 
@@ -105,7 +105,7 @@ function printCv() {
           </div>
 
           <div class="cv-entry">
-            <p><strong>dibimbing.id</strong> | Feb 2024 - Jun 2024</p>
+            <p><strong class="cv-job">dibimbing.id</strong> | Feb 2024 - Jun 2024</p>
             <p>Fullstack Engineer Intern, Jakarta</p>
             <ul>
               <li>Maintained the LMS application, landing page, and talent management application using Next.js, Astro, and Tailwind CSS</li>
@@ -207,6 +207,11 @@ function printCv() {
 .cv-entry {
   margin-bottom: 5px;
   break-inside: avoid;
+}
+
+.cv-job {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 /* Tailwind preflight removes bullets, so set them explicitly */
